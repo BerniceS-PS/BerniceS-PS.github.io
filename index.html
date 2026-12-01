@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bernice Shen — Marketing Analytics & Ad Product Portfolio</title>
+<meta name="description" content="Portfolio of Pei-San (Bernice) Shen: marketing analytics, ad product, and program management.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#16181d;--ink2:#4a4f5a;--ink3:#7a808c;--bg:#faf8f4;--card:#fff;--line:#e7e3da;--accent:#1f6f5c;--accent-soft:#e6f1ed;--warm:#b5532c}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.65;font-size:17px}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+nav{position:sticky;top:0;background:rgba(250,248,244,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:10}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:60px}
+nav .name{font-family:Fraunces,serif;font-weight:650;font-size:19px;color:var(--ink);text-decoration:none}
+nav .links a{margin-left:24px;color:var(--ink2);text-decoration:none;font-size:15px}
+nav .links a:hover{color:var(--accent)}
+header{padding:96px 0 72px}
+.eyebrow{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:600}
+h1{font-family:Fraunces,serif;font-weight:650;font-size:clamp(36px,5.4vw,58px);line-height:1.1;margin:16px 0 22px;max-width:880px}
+h1 em{font-style:normal;color:var(--accent)}
+.lede{font-size:19px;color:var(--ink2);max-width:720px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:48px}
+.stat{border-top:2px solid var(--ink);padding-top:12px}
+.stat b{font-family:Fraunces,serif;font-size:30px;font-weight:650;display:block}
+.stat span{font-size:14px;color:var(--ink3)}
+.cta{margin-top:40px;display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:11px 20px;border-radius:999px;text-decoration:none;font-weight:500;font-size:15px}
+.btn.primary{background:var(--ink);color:#fff}
+.btn.ghost{border:1px solid var(--ink);color:var(--ink)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-family:Fraunces,serif;font-weight:650;font-size:34px;margin-bottom:8px}
+.sub{color:var(--ink2);margin-bottom:40px}
+.project{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:40px;margin-bottom:32px}
+.ptop{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:flex-start}
+.tag{display:inline-block;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:4px 10px;border-radius:999px;background:var(--accent-soft);color:var(--accent);margin:0 6px 8px 0}
+.tag.warm{background:#f6e7df;color:var(--warm)}
+h3{font-family:Fraunces,serif;font-weight:650;font-size:27px;line-height:1.2;margin:6px 0 6px}
+.meta{font-size:14px;color:var(--ink3)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:28px}
+h4{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--ink3);margin-bottom:8px}
+p+p{margin-top:12px}
+ul{padding-left:20px}
+li{margin-bottom:6px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:28px}
+.metric{background:var(--bg);border-radius:12px;padding:18px}
+.metric b{font-family:Fraunces,serif;font-size:28px;color:var(--accent);display:block;line-height:1.1}
+.metric span{font-size:14px;color:var(--ink2)}
+.mine{margin-top:28px;border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+figure{margin-top:28px}
+figure img{width:100%;border-radius:10px;border:1px solid var(--line)}
+figcaption{font-size:13px;color:var(--ink3);margin-top:8px}
+.figs{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.note{font-size:13px;color:var(--ink3);margin-top:20px;font-style:italic}
+table{width:100%;border-collapse:collapse;margin-top:12px;font-size:15px}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3);font-weight:600}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.bars{background:var(--bg);border-radius:12px;padding:22px}
+.bar{display:grid;grid-template-columns:220px 1fr 56px;gap:12px;align-items:center;margin:10px 0;font-size:14px}
+.bar i{display:block;height:14px;border-radius:7px;background:var(--accent)}
+.bar b{font-family:Fraunces,serif;text-align:right}
+@media(max-width:600px){.bar{grid-template-columns:1fr 50px}.bar span{grid-column:1/-1}}
+.hero{display:grid;grid-template-columns:1fr 300px;gap:48px;align-items:center}
+.portrait{width:100%;aspect-ratio:1;object-fit:cover;border-radius:50%;border:6px solid #fff;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+.hl{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.hl .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px}
+.hl .card b.big{font-family:Fraunces,serif;font-size:32px;color:var(--accent);display:block;line-height:1.1;margin:10px 0 4px}
+.hl .card .who{font-size:13px;color:var(--ink3)}
+.hl .card ul{margin-top:12px;font-size:15px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:28px;border-bottom:1px solid var(--line)}
+.tabs button{font:600 16px Inter,sans-serif;background:none;border:0;border-bottom:3px solid transparent;padding:12px 18px;min-height:44px;cursor:pointer;color:var(--ink3);margin-bottom:-1px}
+.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
+.tabs button:hover{color:var(--ink)}
+.tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+footer{padding:56px 0;border-top:1px solid var(--line);color:var(--ink3);font-size:14px}
+@media(max-width:760px){.hero,.hl{grid-template-columns:1fr}.portrait{max-width:220px;order:-1}.stats,.metrics{grid-template-columns:1fr 1fr}.grid2,.skills,.figs{grid-template-columns:1fr}.project{padding:26px}nav .links{display:none}header{padding:64px 0 48px}}
+</style>
+</head>
+<body>
+<nav><div class="wrap"><a class="name" href="#">Bernice Shen</a><div class="links"><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div></div></nav>
+
+<header><div class="wrap hero"><div>
+  <div class="eyebrow">Marketing Analytics · Ad Product · Program Management</div>
+  <h1>I turn media data into <em>decisions about where the next dollar goes.</em></h1>
+  <p class="lede">7+ years planning media for Samsung, UNIQLO, Mars and Kao across Publicis, Dentsu and Hakuhodo, now completing an M.S. in Information Systems at the University of Washington Foster School of Business. I sit where advertisers, ad platforms and data meet, and I want to build the ad products I spent years buying.</p>
+  </div><img class="portrait" src="images/bernice.jpg" alt="Portrait of Bernice Shen"></div><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b>7+ yrs</b><span>media strategy at global agencies</span></div>
+    <div class="stat"><b>7</b><span>Samsung flagship launches led</span></div>
+    <div class="stat"><b>200%+</b><span>over first-month ROAS target, Royal Canin eCommerce</span></div>
+    <div class="stat"><b>+130% YoY</b><span>UNIQLO Taiwan revenue, #1 APAC market by ROAS</span></div>
+  </div>
+  <div class="cta"><a class="btn primary" href="#work">See the work</a><a class="btn ghost" href="https://www.linkedin.com/in/bernice-shen/" target="_blank" rel="noopener">LinkedIn</a></div>
+</div></header>
+
+<section id="work"><div class="wrap">
+  <h2>Selected work</h2>
+  <p class="sub">Industry work, graduate projects, and something I built for the love of it.</p>
+  <div class="tabs" role="tablist">
+    <button role="tab" id="t-work" aria-selected="true" aria-controls="work-panel">Work</button>
+    <button role="tab" id="t-academic" aria-selected="false" aria-controls="academic-panel">Academic</button>
+    <button role="tab" id="t-interest" aria-selected="false" aria-controls="interest-panel">Interest</button>
+  </div>
+  <div class="panel" id="work-panel" role="tabpanel" aria-labelledby="t-work">
+  <!-- 1 Samsung -->
+  <article class="project">
+    <span class="tag warm">Industry · Starcom</span><span class="tag">Media analytics</span><span class="tag">Ad platforms</span>
+    <h3>Flagship launch media optimization, across four generations</h3>
+    <div class="meta">Samsung Galaxy flagship launches, Taiwan · Planning Manager · 2022–2024</div>
+    <figure><img src="images/samsung-z-flip6.jpg" alt="Galaxy Z Flip6 launch key visual"><figcaption>Galaxy Z Flip6 launch creative (2024). Creative © Samsung; my role was media strategy and buying.</figcaption></figure>
+    <div class="grid2">
+      <div><h4>The problem</h4><p>Every year a new foldable launch had to win attention against a major competitor's launch in the same window, and in 2024 the budget fell to about 0.6× of the previous generation. The question was how to keep awareness and reach at the same level with far less money.</p></div>
+      <div><h4>My approach</h4><p>I treated each launch's post-buy review as a dataset, not a recap. I compared reach, cost and funnel metrics generation by generation (Z4 → Z5 → Z6, plus S23), carried the winning tactics forward, and tested one new buying method per channel on each launch.</p></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><b>~0.6×</b><span>budget vs. prior launch, with reach held about flat</span></div>
+      <div class="metric"><b>−20–30%</b><span>CPM and CPC vs. the previous two generations</span></div>
+      <div class="metric"><b>5×</b><span>deeper conversions (view item / add to cart) from AI-driven targeting</span></div>
+    </div>
+    <div class="grid2">
+      <div><h4>What we learned and kept</h4>
+        <ul>
+          <li><b>Widening pre-order targeting from 18–44 to 18–54</b> did not dilute reach among 18–34s. It lifted total pre-order reach 1.3× and cut cost per reach by about 7%. It is now the recommended default.</li>
+          <li><b>Shifting from TV to digital:</b> TV fell to about 0.65× and ran only in the first four weeks. Digital buying moved to cross-platform programmatic (CTV/OTT) to manage frequency.</li>
+          <li><b>A new YouTube Masthead buy</b> (2-hour CPH plus 3-day CPM) delivered the highest Masthead reach of any launch, 1.2× the prior generation, and grew 45+ reach more than 1.7× to cover the TV cut.</li>
+        </ul></div>
+      <div><h4>Testing ad products from the buyer's side</h4>
+        <ul>
+          <li><b>AI-targeting vs. standard optimization (GDN / YouTube):</b> AI targeting cost more per click but drove 5× more add-to-cart actions. The lesson: judge an ad product by the funnel metric that carries business value.</li>
+          <li><b>Real-time creative:</b> creative tied to live Olympic moments got 2.7× the click-through rate of the prior launch's creative.</li>
+          <li>Recognized with the <b>Samsung APAC Media Awards</b>, and the campaigns contributed to a 7%+ lift in brand awareness.</li>
+        </ul></div>
+    </div>
+    <figure class="bars"><h4>Z6 vs. the previous launch (previous launch = 1.0×)</h4>
+      <div class="bar"><span>Total media budget</span><i style="width:39%;background:#c9c4b8"></i><b>0.59×</b></div>
+      <div class="bar"><span>Pre-order reach</span><i style="width:87%"></i><b>1.3×</b></div>
+      <div class="bar"><span>YouTube Masthead reach</span><i style="width:80%"></i><b>1.2×</b></div>
+      <div class="bar"><span>Reach among ages 45+</span><i style="width:100%"></i><b>1.5×</b></div>
+      <figcaption>Less money, wider reach: the launch was rebuilt around efficiency rather than spend. Chart is my own and redrawn from ratios only.</figcaption>
+    </figure>
+    <p class="note">Client budgets and absolute spend are confidential and left out. All figures are ratios against prior launches.</p>
+  </article>
+
+  <!-- UNIQLO -->
+  <article class="project">
+    <span class="tag warm">Industry · Carat (Dentsu)</span><span class="tag">Performance media</span><span class="tag">Budget allocation</span>
+    <h3>UNIQLO Taiwan: growing revenue with conversion media, month by month</h3>
+    <div class="meta">UNIQLO Taiwan · Planning Manager · Nov 2024 – Jan 2026</div>
+    <figure><img src="images/uniqlo.jpg" alt="UNIQLO Masterpiece campaign visual"><figcaption>UNIQLO campaign creative. Creative © UNIQLO; my role was media strategy and buying.</figcaption></figure>
+    <div class="metrics">
+      <div class="metric"><b>+130% YoY</b><span>campaign-driven revenue growth</span></div>
+      <div class="metric"><b>#1 in APAC</b><span>UNIQLO Taiwan became the top market by ROAS</span></div>
+      <div class="metric"><b>10×</b><span>Google App budget scaled in testing, with ROAS still strong</span></div>
+    </div>
+    <div class="grid2">
+      <div><h4>The problem</h4><p>Unlike Samsung's brand-building launches, UNIQLO is judged on deep conversion. Every month carried a sales target set at 110%+ of the prior year. Pushing more money into the best-performing channel doesn't scale: every channel has a ceiling on how much it can absorb before returns fall.</p></div>
+      <div><h4>My approach</h4><p>I planned bottom-up from each month's revenue target. I split budget across conversion channels based on each one's <b>capacity</b> and a minimum <b>ROAS threshold</b>, not on last month's winner alone. Then I watched results daily and weekly and moved budget fast.</p></div>
+    </div>
+    <div class="grid2">
+      <div><h4>Finding each channel's limit</h4>
+        <ul>
+          <li>Each month I tested how far a key conversion channel could scale. <b>Google App campaigns grew 10× in monthly budget</b> while ROAS held at a very strong level.</li>
+          <li>The channel mix covered Google Search, App, Performance Max and YouTube Demand Gen, Meta, Appier, Criteo and Taboola, with TV and transit out-of-home for reach.</li>
+        </ul></div>
+      <div><h4>Reading demand in real time</h4>
+        <ul>
+          <li>I tracked weather and online conversation to spot each period's <b>hero item</b>, then shifted exposure toward it while demand was rising.</li>
+          <li>I mentored junior planners on the 9-person team, which won Dentsu Taiwan's <b>Best Team Award</b>.</li>
+        </ul></div>
+    </div>
+    <p class="note">Budgets are confidential; growth figures are shown as multiples.</p>
+  </article>
+
+  <!-- Royal Canin -->
+  <article class="project">
+    <span class="tag warm">Industry · Starcom (Publicis)</span><span class="tag">Retail media</span><span class="tag">AI operations</span>
+    <h3>Royal Canin: first eCommerce ads, and an AI agent to keep execution on track</h3>
+    <div class="meta">Royal Canin Taiwan (Mars, Inc.) · Planning Manager · 2026</div>
+    <figure><img src="images/royal-canin.jpg" alt="Royal Canin brand visual: Every pet is unique"><figcaption>Royal Canin brand visual. Creative © Royal Canin; my role was media strategy and eCommerce advertising.</figcaption></figure>
+    <div class="metrics">
+      <div class="metric"><b>200%+</b><span>over the first-month ROAS target</span></div>
+      <div class="metric"><b>30% → &lt;10%</b><span>setup and tracking errors in regional–local onboarding</span></div>
+      <div class="metric"><b>1st</b><span>eCommerce advertising program for Royal Canin Taiwan</span></div>
+    </div>
+    <div class="grid2">
+      <div><h4>Launching eCommerce ads</h4><p>I connected Meta with Shopee and momo shopping data to build high-intent audiences:</p>
+        <ul>
+          <li>Retargeting people who bought in the last 90–180 days</li>
+          <li>People who viewed competitor products or visited our pages</li>
+          <li>Location-based audiences who visited vet clinics or pet stores in the past month</li>
+        </ul>
+        <p>I aligned conversion goals with stakeholders before launch, and the program beat its first-month ROAS target by more than 200%.</p></div>
+      <div><h4>Fixing execution with a Copilot agent</h4><p>Search ads were underperforming, and the offshore execution team was hard to coordinate with across time zones. I set up a <b>Microsoft Copilot agent</b> to check that each setup was accurate and on time, and linked it to a shared Google Sheet that tracked whether performance improved and what had been changed.</p>
+        <p>Most errors came from the ad setup process itself: no one clearly owned checking each setup or confirming that ads had actually gone live. I wrote SOPs for regional and local teams that assign who sets up, who checks, and who confirms launch. Together with the agent, this cut setup and tracking errors from 30% to <b>under 10%</b>.</p></div>
+    </div>
+  </article>
+  <h3 style="margin:40px 0 6px">Earlier work</h3>
+  <p class="sub">Japanese beauty and home brands at Hakuhodo.</p>
+  <div class="hl" style="grid-template-columns:minmax(0,1fr)">
+    <div class="card"><span class="tag">Hakuhodo</span><div class="who">Kao · Kanebo · Nitori · 2018–2021</div><b class="big">+10%</b><span>Kanebo sunscreen market share over two years</span>
+      <ul><li>Coordinated cross-functional teams on integrated campaigns for Japanese beauty and home brands.</li><li>Named Hakuhodo Taiwan's <b>Outstanding Employee (2019)</b>.</li></ul></div>
+  </div>
+  <p class="note">Also at Starcom: Google and Meta pioneer testing programs that grew client media investment 20%+ and brand lift 5%+.</p>
+  </div>
+  <div class="panel" id="academic-panel" role="tabpanel" aria-labelledby="t-academic" hidden>
+  <!-- 2 502 -->
+  <article class="project">
+    <span class="tag">Grad project · MSIS 502</span><span class="tag">Python</span><span class="tag">Predictive modeling</span>
+    <h3>Predicting customer value to decide where a limited marketing budget goes</h3>
+    <div class="meta">Team of 6 · UCI Online Retail II · 1.07M transactions, 5,281 customers · Autumn 2026</div>
+    <figure><img src="images/clv-budget-matrix.jpg" alt="RFM segment by predicted decile budget matrix"><figcaption>Where should the budget go? RFM segment × predicted decile, with the top 3 investment priorities.</figcaption></figure>
+    <div class="grid2">
+      <div><h4>The problem</h4><p>A retailer can't spend equally on every customer, and six in ten customers buy nothing in the next 90 days. We predicted each customer's next-90-day net revenue using only data available at the budget-setting cutoff, so the model avoids target leakage.</p></div>
+      <div><h4>The approach</h4><p>We cleaned the data into two datasets (company-level sales and customer modeling), engineered RFM features as of the cutoff, segmented customers, and built a regression model that ranks customers by predicted value.</p></div>
+    </div>
+    <div class="mine"><h4>My part: from model output to budget decision</h4>
+      <p>I owned the last step, taking a prediction and turning it into an allocation a marketing team could act on. I evaluated the model as a <b>targeting tool</b> with a gains curve and decile lift, not only by prediction error. Then I crossed the predicted deciles with the RFM segments to find the three customer groups worth funding first, each with its own play: protect and grow, develop, or win back.</p></div>
+    <div class="metrics">
+      <div class="metric"><b>59%</b><span>of actual future revenue captured by the top 10% of predicted customers</span></div>
+      <div class="metric"><b>5.9×</b><span>revenue lift vs. random targeting</span></div>
+      <div class="metric"><b>31% → 79%</b><span>of customers → share of predicted revenue in the top 3 priority cells</span></div>
+    </div>
+  </article>
+  <!-- 3 AccessGuard -->
+  <article class="project">
+    <span class="tag">Grad project · MSIS 524</span><span class="tag">Product management</span><span class="tag">Agentic AI</span>
+    <h3>AccessGuard AI: an agent that makes role-change access reviews audit-ready</h3>
+    <div class="meta">Team of 6 · Release One pitch · Autumn 2026 · <a href="https://github.com/LostGovernment/accessguard-ai-prototype" target="_blank" rel="noopener">Prototype on GitHub</a></div>
+    <figure><img src="images/accessguard-prototype.jpg" alt="AccessGuard UI prototype review screen"><figcaption>UI prototype: each flag shows its source row, the rule checked and a plain-language explanation.</figcaption></figure>
+    <div class="grid2">
+      <div><h4>The problem</h4><p>When employees change roles, their old access often stays. Reviews are manual: export, compare in spreadsheets, email owners, decide, and document after the fact. 22% of breaches start with credential abuse, and auditors need to see who approved each decision and why.</p></div>
+      <div><h4>The product</h4><p>An agent that works on the CSV exports Entra ID, Okta and SailPoint already produce. A rules engine flags access that no longer fits the new role. The agent gathers evidence or asks when data is missing, and the reviewer decides each case, with every decision exported for audit.</p></div>
+    </div>
+    <div class="mine"><h4>My part: scope, safety and adoption</h4>
+      <ul>
+        <li><b>Safe by design:</b> I defined Release One's guardrails. It works on uploaded files only, never grants or revokes access, asks instead of guessing, and keeps a person deciding with the reviewer and time logged. I also wrote an explicit out-of-scope list (live connectors, auto-revocation, autonomous workflows).</li>
+        <li><b>Workflow redesign:</b> I mapped the five manual steps against the new flow, showing that comparison and evidence-gathering move to the tool while the decision stays with a person.</li>
+        <li><b>Adoption plan:</b> I identified CSV preparation as the main barrier and planned templates, a demo and a practice session before the pilot. Success is 3–5 pilot admins completing reviews 30% faster and saying they would use it again.</li>
+      </ul></div>
+    <div class="metrics">
+      <div class="metric"><b>30%</b><span>target: faster review per role change, measured in the pilot</span></div>
+      <div class="metric"><b>35 / 0</b><span>planted mismatches flagged / false flags in the prototype demo</span></div>
+      <div class="metric"><b>100%</b><span>of decisions exported with evidence, reviewer and timestamp</span></div>
+    </div>
+  </article>
+  </div>
+  <div class="panel" id="interest-panel" role="tabpanel" aria-labelledby="t-interest" hidden>
+  <!-- 4 Color -->
+  <article class="project">
+    <span class="tag">Independent project</span><span class="tag">Python</span><span class="tag">AI-assisted build</span>
+    <h3>550 Years of Color: how Western painting got darker, then lighter</h3>
+    <div class="meta">Solo · Built with Python and Claude · <a href="https://bernices-ps.github.io/550-years-of-color/" target="_blank" rel="noopener">View the live project →</a></div>
+    <figure><img src="images/color-hero.jpg" alt="550 Years of Color opening: color glows by 50-year period"><figcaption>Opening view: each glow is 50 years, colored by that period's most common colors, and brighter periods float higher.</figcaption></figure>
+    <div class="grid2">
+      <div><h4>The question</h4><p>I have long loved Renaissance art and museum visits. I wanted to know whether the shift in color across centuries that I noticed in galleries holds up across thousands of paintings, and whether it comes from art movements, individual artists or materials.</p></div>
+      <div><h4>The method</h4><p>I used 6,358 public-domain paintings (1400–1950) from the Art Institute of Chicago, The Met and the National Gallery of Art. The pipeline removes frames and backgrounds, converts pixels to CIELAB to measure lightness and chroma, corrects for each museum's photography differences using 535 artists held by more than one museum, and uses 500 bootstrap resamples for confidence intervals.</p></div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><b>U-shape</b><span>lightness bottoms out around 1650 and recovers by the late 1800s</span></div>
+      <div class="metric"><b>3.2×</b><span>color predicts an artwork's movement better than chance (24.5% vs. 7.7%)</span></div>
+      <div class="metric"><b>6,358</b><span>paintings from 3 museums, 13 movements</span></div>
+    </div>
+    <div class="figs">
+      <figure><img src="images/color-scatter.jpg" alt="Scatter of 6,358 paintings by year and lightness"><figcaption>Explore every painting: filter by movement and museum, then click a dot to see the work and its measurements.</figcaption></figure>
+      <figure><img src="images/color-movements.jpg" alt="Mean lightness by art movement, 1855 to 1895"><figcaption>Same years, different choices: around 1880, Post-Impressionism is 17 points lighter than Realism.</figcaption></figure>
+    </div>
+    <div class="mine"><h4>How I built it</h4><p>I built it with Claude as an AI coding partner. I set the research questions, decided the methodology (museum-bias correction, bootstrapping, capping prolific artists as a robustness check), and checked every result before publishing. It's the same skill set I bring to work: ask a sharp question, use the best tools fast, and stay skeptical of the output.</p></div>
+  </article>
+  </div>
+
+
+
+
+</div></section>
+
+
+<section id="about"><div class="wrap">
+  <h2>About</h2>
+  <div class="grid2" style="margin-top:20px">
+    <div><p>I spent seven years on the buying side of advertising, planning full-funnel launches for Samsung, building UNIQLO Taiwan into the top APAC market by ROAS, and launching Royal Canin Taiwan's first eCommerce ads. I was often the first in the market to test new Google and Meta ad products in pioneer programs.</p>
+    <p>Along the way I kept building tools to fix the process itself. I worked with engineers to automate Samsung reporting (about 30% less manual time) and introduced a Microsoft Copilot agent that cut onboarding errors from 30% to under 10%.</p></div>
+    <div><p>At UW I'm adding the systems side: data modeling, information security and product thinking. I'm looking for roles in <b>marketing analytics</b>, <b>program management</b>, and <b>ad product management</b>, where knowing how advertisers actually buy and measure helps build better products.</p>
+    <p>Outside work I study ballet and travel to historic cities for their museums. I'm fluent in Mandarin and English and hold Japanese JLPT N1.</p></div>
+  </div>
+  <div class="skills" style="margin-top:40px">
+    <div><h4>Analytics</h4><p>SQL, Python (pandas, scikit-learn), Tableau, Looker Studio, Excel, GA4</p></div>
+    <div><h4>Ad platforms</h4><p>Google Ads, YouTube, Meta, The Trade Desk, programmatic and CTV, search, Brand Lift and reach & frequency</p></div>
+    <div><h4>Product & program</h4><p>Release scoping, risk and adoption planning, stakeholder alignment across regional and local teams, AI agents (Copilot, Claude)</p></div>
+  </div>
+</div></section>
+
+<footer id="contact"><div class="wrap">
+  <h2 style="color:var(--ink);margin-bottom:12px">Let's talk</h2>
+  <p>Seattle, WA · <a href="mailto:elf25879@gmail.com">elf25879@gmail.com</a> · <a href="https://www.linkedin.com/in/bernice-shen/" target="_blank" rel="noopener">LinkedIn</a></p>
+  <p style="margin-top:24px">© 2026 Pei-San (Bernice) Shen</p>
+</div></footer>
+<script>{
+const tabs=[...document.querySelectorAll('[role=tab]')];
+function pick(id,push){tabs.forEach(b=>{const on=b.id==='t-'+id;b.setAttribute('aria-selected',on);document.getElementById(b.getAttribute('aria-controls')).hidden=!on});}
+tabs.forEach(b=>b.addEventListener('click',()=>pick(b.id.slice(2))));
+tabs.forEach((b,i)=>b.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){const n=tabs[(i+(e.key==='ArrowRight'?1:tabs.length-1))%tabs.length];n.focus();pick(n.id.slice(2))}}));
+}</script>
+</body>
+</html>
