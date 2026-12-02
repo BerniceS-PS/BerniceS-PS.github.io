@@ -77,6 +77,10 @@ th{font-size:12px;text-transform:uppercase;letter-spacing:.08em;color:var(--ink3
 .tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--accent)}
 .tabs button:hover{color:var(--ink)}
 .tabs button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.soon{display:grid;grid-template-columns:200px minmax(0,1fr);gap:32px;align-items:center}
+.soon-img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:14px;border:1px solid var(--line)}
+.soon-sub{font-family:Fraunces,serif;font-size:19px;color:var(--ink2);margin-bottom:12px}
+@media(max-width:600px){.soon{grid-template-columns:1fr}.soon-img{max-width:180px}}
 footer{padding:56px 0;border-top:1px solid var(--line);color:var(--ink3);font-size:14px}
 @media(max-width:760px){.hero,.hl{grid-template-columns:1fr}.portrait{max-width:220px;order:-1}.stats,.metrics{grid-template-columns:1fr 1fr}.grid2,.skills,.figs{grid-template-columns:1fr}.project{padding:26px}nav .links{display:none}header{padding:64px 0 48px}}
 </style>
@@ -271,11 +275,16 @@ footer{padding:56px 0;border-top:1px solid var(--line);color:var(--ink3);font-si
     </div>
     <div class="mine"><h4>How I built it</h4><p>I built it with Claude as an AI coding partner. I set the research questions, decided the methodology (museum-bias correction, bootstrapping, capping prolific artists as a robustness check), and checked every result before publishing. It's the same skill set I bring to work: ask a sharp question, use the best tools fast, and stay skeptical of the output.</p></div>
   </article>
+  <article class="project soon">
+    <img class="soon-img" src="images/meowgpt.jpg" alt="MeowGPT logo: a cat silhouette with sound waves">
+    <div>
+      <span class="tag warm">Coming soon · In development</span><span class="tag">Multimodal AI</span><span class="tag">Machine learning</span>
+      <h3>MeowGPT 🐾</h3>
+      <p class="soon-sub">From everyday meows to meaningful insights.</p>
+      <p>An AI-powered passion project exploring feline communication through multi-source data integration, automated data discovery, multimodal AI, and machine learning. Designed to transform unstructured audio and video into behavioral insights, bridging data science with a playful, human-centered product experience.</p>
+    </div>
+  </article>
   </div>
-
-
-
-
 </div></section>
 
 
